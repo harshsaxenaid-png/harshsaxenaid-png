@@ -11,7 +11,7 @@ Credits and references used in this README:
    https://github.com/anuraghazra/github-readme-stats
 -->
 
-# 🐐 HARSH SAXENA
+#  HARSH SAXENA
 
 **AI Systems Engineer | ML, RAG, Optimization & Scalable Intelligent Systems**
 
