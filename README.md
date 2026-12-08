@@ -13,20 +13,14 @@ Credits and references used in this README:
 
 #  HARSH SAXENA
 
-**Information Technology Student | AI/ML & Backend Engineering**
+**Computer Science Student | AI/ML & Backend Engineering**
 
 ---
 
 
 ## About Me
 
-* Currently serving as **Assistant AI/ML Lead at IIIT Bhopal**, mentoring 500+ students and guiding teams on building complete ML pipelines.
-* I build **end-to-end AI systems**, combining machine learning, optimization, and backend engineering to solve real-world decision problems.
-* Designed **production-grade ML pipelines** leveraging ensemble models, time-series learning, and multi-metric evaluation for reliable decision-making systems.
-* Built **advanced RAG-based and multimodal AI applications**, integrating text, documents, and audio with high-performance retrieval (FAISS, embeddings).
-* Strong focus on **interpretability, constraint-aware design, and system reliability**, ensuring solutions are practical, explainable, and deployable.
-* Experienced in **deploying scalable AI services** using FastAPI and modern backend architectures with low-latency and high-availability requirements.
-* Comfortable across the stack — from **data processing and modeling → system design → deployment → real-world impact**.
+✮I'm a 3rd year B.Tech student at IIIT Bhopal with a CGPA of 8.89, interested in backend engineering and AI/ML.
 
 ---
 
