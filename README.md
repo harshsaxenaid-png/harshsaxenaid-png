@@ -145,7 +145,7 @@ Credits and references used in this README:
   <img
     src="https://raw.githubusercontent.com/harshsaxenaid-png/TaskFlow/main/assets/TaskFlowIMG.webp"
     alt="TaskFlow Distributed Infrastructure"
-    width="700"
+    width="400"
   />
 </p>
 
