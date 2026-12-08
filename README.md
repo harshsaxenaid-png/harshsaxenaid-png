@@ -158,9 +158,7 @@ Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Ngin
 - Achieved **99.991% success rate** across 22,419 requests in a 5-minute test.
 
 <p align="center">
-  <a href="YOUR_TASKFLOW_VIDEO_LINK">▶️ Demo Video</a>
-  &nbsp; | &nbsp;
-  <a href="YOUR_TASKFLOW_GITHUB_LINK">💻 GitHub Repository</a>
+  <a href="https://github.com/harshsaxenaid-png/TaskFlow">🖥️ GitHub Repository</a>
 </p>
 
 ---
@@ -168,7 +166,7 @@ Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Ngin
 ### 2. Clinical AI – Multimodal Medical AI Platform
 
 <p align="center">
-  <img src="assets/clinical-ai.png" alt="Clinical AI" width="85%">
+  <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop" alt="Clinical AI" width="85%">
 </p>
 
 **What it does:**  
