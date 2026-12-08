@@ -217,14 +217,17 @@ Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, an
 </p>
 
 
-### 🧩 Specialized AI/ML Expertise
-* **Retrieval-Augmented Generation (RAG)** - Vector databases, semantic embeddings, FAISS (1M+ vectors)
-* **Ensemble Modeling** - XGBoost, Random Forest, GBM, Linear Models with auto-selection
-* **Time-Series Analysis** - LSTMs, Rolling-Window Features, Walk-Forward Validation
-* **Optimization** - OR-Tools CP-SAT, Constraint Satisfaction Problems (CSP)
-* **NLP & Transformers** - BERT, GPT, Medical NLP, Document Processing (docTR, OCR)
-* **Multimodal AI** - PDF, Audio (Whisper), Text integration with safety-constrained pipelines
-* **Explainable AI** - Counterfactual Analysis, What-if Simulations, Model Interpretability
+### 🧩 Backend & AI/ML Expertise
+
+* **Backend Engineering** – FastAPI, REST APIs, AsyncIO, JWT Authentication, PostgreSQL, MongoDB
+  
+* **Distributed Systems** – Redis, Message Queues, Concurrent Processing, Fault Tolerance, Rate Limiting
+  
+* **Machine Learning** – PyTorch, Scikit-learn, XGBoost, Random Forest, Time-Series Forecasting
+  
+* **LLMs & NLP** – Transformers, RAG, FAISS, LangChain, Semantic Search, Knowledge Graph Retrieval
+  
+* **Optimization & Multimodal AI** – OR-Tools CP-SAT, Constraint Optimization, Whisper, OCR (docTR), Vision Transformers
 
 ---
 
