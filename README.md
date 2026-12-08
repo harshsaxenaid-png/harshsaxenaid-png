@@ -63,7 +63,7 @@ Credits and references used in this README:
 
 ---
 
-
+---
 
 ## 🚀 Featured Projects
 
@@ -78,12 +78,15 @@ Credits and references used in this README:
 </p>
 
 **What it does:**  
+
 A distributed task processing system where applications submit background jobs that are executed by multiple workers in parallel.
 
 **What I built:**  
+
 Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Nginx. Scaled the architecture from 1 API server and 1 worker to 3 API servers and 3 workers. Implemented automatic failure recovery, job retries, duplicate execution prevention, advanced rate limiting, and load balancing.
 
 **Results:**
+
 - Achieved **6.38× higher throughput** (11.83 jobs/sec).
 - Reduced job completion time by **84.3%**.
 - Recovered **3/3 interrupted jobs** after worker crashes, with zero stranded tasks across 18 jobs.
@@ -137,12 +140,15 @@ Developed the multimodal processing and RAG pipeline, covering OCR, speech trans
 </p>
 
 **What it does:**  
+
 An intelligent metro scheduling system that generates optimized train schedules while accounting for train availability, route continuity, and maintenance requirements.
 
 **What I built:**  
+
 Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, and OR-Tools CP-SAT. Implemented ML-based maintenance priority prediction and constraint-based scheduling, integrating the system with FastAPI and PostgreSQL.
 
 **Results:**
+
 - Generated feasible schedules for **25+ trains** across **1,000+ trips**.
 - Improved scheduling efficiency by **12%** over the baseline.
 - Incorporated maintenance windows and train availability into scheduling decisions.
