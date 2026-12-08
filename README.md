@@ -136,51 +136,83 @@ Credits and references used in this README:
 
 ---
 
+
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/harshsaxenaid-png/kochi_metro_backend">
-        <img src="https://images.unsplash.com/photo-1554672407-fb6497588810?w=800&auto=format&fit=crop"
-             alt="Metro Scheduling System"
-             style="width:100%; height:200px; object-fit:cover; border-radius:8px;"/>
-      </a>
-      <br/>
-      <b>AI-Driven Metro Scheduling Engine</b><br/>
-      <sub>Hybrid scheduling system processing 2,500+ trips using ensemble ML (XGBoost, Random Forest) and OR-Tools constraint optimization with explainable AI scoring.</sub><br/>
-      🔗 <a href="https://github.com/harshsaxenaid-png/kochi_metro_backend">Repo</a>
-      <br/>
-      <sub>Tags: XGBoost, OR-Tools, Explainable AI</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/harshsaxenaid-png/clinical_ai_backend">
-        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop"
-             alt="Clinical AI System"
-             style="width:100%; height:200px; object-fit:cover; border-radius:8px;"/>
-      </a>
-      <br/>
-      <b>Clinical AI Decision Support</b><br/>
-      <sub>Multimodal RAG system reducing diagnosis time by 75% (20→5 min) with 92% accuracy across 200+ conditions using FAISS, Whisper, and FastAPI.</sub><br/>
-      🔗 <a href="https://github.com/harshsaxenaid-png/clinical_ai_backend">Repo</a>
-      <br/>
-      <sub>Tags: RAG, FAISS, Medical NLP, FastAPI</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/harshsaxenaid-png/MarketSenseAI">
-        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&auto=format&fit=crop"
-             alt="Market Prediction AI"
-             style="width:100%; height:200px; object-fit:cover; border-radius:8px;"/>
-      </a>
-      <br/>
-      <b>MarketSenseAI</b><br/>
-      <sub>Time-series prediction engine with LSTM models achieving ~89% directional accuracy, integrated with LLM reasoning layer for analyst-grade explanations.</sub><br/>
-      🔗 <a href="https://github.com/harshsaxenaid-png/MarketSenseAI">Repo</a>
-      <br/>
-      <sub>Tags: LSTM, Time-Series, RAG, Streamlit</sub>
-    </td>
-  </tr>
-</table>
+### 1. TaskFlow – Distributed Task Processing
+
+<p align="center">
+  <img src="assets/taskflow.png" alt="TaskFlow" width="85%">
+</p>
+
+**What it does:**  
+A distributed task processing system where applications submit background jobs that are executed by multiple workers in parallel.
+
+**What I built:**  
+Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Nginx. Scaled the architecture from 1 API server and 1 worker to 3 API servers and 3 workers. Implemented automatic failure recovery, job retries, duplicate execution prevention, advanced rate limiting, and load balancing.
+
+**Results:**
+- Achieved **6.38× higher throughput** (11.83 jobs/sec).
+- Reduced job completion time by **84.3%**.
+- Recovered **3/3 interrupted jobs** after worker crashes, with zero stranded tasks across 18 jobs.
+- Achieved **99.991% success rate** across 22,419 requests in a 5-minute test.
+
+<p align="center">
+  <a href="YOUR_TASKFLOW_VIDEO_LINK">▶️ Demo Video</a>
+  &nbsp; | &nbsp;
+  <a href="YOUR_TASKFLOW_GITHUB_LINK">💻 GitHub Repository</a>
+</p>
+
+---
+
+### 2. Clinical AI – Multimodal Medical AI Platform
+
+<p align="center">
+  <img src="assets/clinical-ai.png" alt="Clinical AI" width="85%">
+</p>
+
+**What it does:**  
+An AI platform that helps doctors analyze medical information from text, PDFs, images, and audio to generate explainable diagnostic suggestions.
+
+**What I built:**  
+Developed the multimodal processing and RAG pipeline, covering OCR, speech transcription, document processing, embeddings, and semantic retrieval. Integrated FAISS and Redis to retrieve relevant medical knowledge and support AI-generated diagnostic suggestions.
+
+**Results:**
+- Built a searchable knowledge base of **4,000+ medical articles**.
+- Improved diagnostic accuracy by **15%**.
+- Improved retrieval relevance by **25%**.
+
+<p align="center">
+  <a href="YOUR_CLINICAL_AI_VIDEO_LINK">▶️ Demo Video</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/harshsaxenaid-png/clinical_ai_backend">💻 GitHub Repository</a>
+</p>
+
+---
+
+### 3. Metro Schedule Optimization – AI-Driven Scheduling System
+
+<p align="center">
+  <img src="assets/metro-scheduler.png" alt="Metro Schedule Optimization" width="85%">
+</p>
+
+**What it does:**  
+An intelligent metro scheduling system that generates optimized train schedules while accounting for train availability, route continuity, and maintenance requirements.
+
+**What I built:**  
+Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, and OR-Tools CP-SAT. Implemented ML-based maintenance priority prediction and constraint-based scheduling, integrating the system with FastAPI and PostgreSQL.
+
+**Results:**
+- Generated feasible schedules for **25+ trains** across **1,000+ trips**.
+- Improved scheduling efficiency by **12%** over the baseline.
+- Incorporated maintenance windows and train availability into scheduling decisions.
+- Automated scheduling through constraint-based optimization.
+
+<p align="center">
+  <a href="YOUR_METRO_VIDEO_LINK">▶️ Demo Video</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/harshsaxenaid-png/kochi_metro_backend">💻 GitHub Repository</a>
+</p>
 
 ---
 
