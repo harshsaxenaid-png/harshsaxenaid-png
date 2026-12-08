@@ -201,7 +201,11 @@ Developed the multimodal processing and RAG pipeline, covering OCR, speech trans
 ### 3. Metro Schedule Optimization – AI-Driven Scheduling System
 
 <p align="center">
-  <img src="assets/metro-scheduler.png" alt="Metro Schedule Optimization" width="85%">
+  <img
+    src="https://raw.githubusercontent.com/harshsaxenaid-png/kochi_metro_backend/main/assets/7a0b3110-315e-4546-a30e-eb41ceea2ddd.webp"
+    alt="Metro Schedule Optimization"
+    width="400"
+  />
 </p>
 
 **What it does:**  
