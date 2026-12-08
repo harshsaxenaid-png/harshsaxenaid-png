@@ -34,6 +34,21 @@ Credits and references used in this README:
 
 ✰ AI/ML Lead @ IIIT Bhopal - Leading software engineering and ML workshops, mentoring 700+ students and helping teams tackle technical challenges.
 
+---
+
+
+## Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/harsh-saxena-25157b244/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:harshsaxenaid@gmail.com" target="_blank">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/>
+  </a>
+</p>
+
 
 
 ---
@@ -238,18 +253,6 @@ Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, an
 ---
 
 
-
-## Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/harsh-saxena-25157b244/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:harshsaxenaid@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/>
-  </a>
-</p>
 
 
 
