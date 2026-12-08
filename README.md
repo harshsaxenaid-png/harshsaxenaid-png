@@ -21,15 +21,16 @@ Credits and references used in this README:
 ## About Me
 
 
+
 ✰ I'm a 3rd-year B.Tech student at IIIT Bhopal with a CGPA of 8.89, interested in backend engineering and AI/ML.
 
-✰ Ex-Software Intern @ DRDO — Developed and evaluated NLP pipelines for extracting structured information from unstructured documents, comparing extraction approaches and optimizing processing workflows.
+✰ Ex-Software Intern @ DRDO - Developed and evaluated NLP pipelines for extracting structured information from unstructured documents, comparing extraction approaches and optimizing processing workflows.
 
-✰ Research Intern @ IIT (BHU), Varanasi — Developing multi-level knowledge graph retrieval pipelines for structured data processing, relationship-aware retrieval, and contextual reasoning in large-scale RAG systems.
+✰ Research Intern @ IIT (BHU), Varanasi - Developing multi-level knowledge graph retrieval pipelines for structured data processing, relationship-aware retrieval, and contextual reasoning in large-scale RAG systems.
 
-✰ Amazon ML Summer School 2026 — Selected among the top 1% nationwide.
+✰ Amazon ML Summer School 2026 - Selected among the top 1% nationwide.
 
-✰ AI/ML Lead @ IIIT Bhopal — Leading software engineering and ML workshops, mentoring 700+ students and helping teams tackle technical challenges.
+✰ AI/ML Lead @ IIIT Bhopal - Leading software engineering and ML workshops, mentoring 700+ students and helping teams tackle technical challenges.
 
 ✰ Point of Contact (POC) @ Training & Placement Cell, IIIT Bhopal.
 
@@ -37,12 +38,15 @@ Credits and references used in this README:
 
 ## 🏆 Achievements
 
-**🥇 4th Place** – Inter-IIIT Hackathon  
-*Represented IIIT Bhopal as it's top team, competing against teams from 25+ IIITs*
+✰ **Amazon ML Summer School 2026** — Selected among the top 1% nationwide.
 
-**🥇 1st Position** – Hack-o-Sprint 3.0 (SIH Internal Hackathon)  
-*Led ML development and delivered a complete end-to-end machine learning solution*
+✰ **1st Place – Hack-o-Sprint 3.0** — built an ML + optimization solution for real-world transit scheduling.
 
+✰ **4th Place – Inter-IIIT Hackathon** — Represented IIIT Bhopal as its highest-ranked team among 25+ IIITs.
+
+✰ **LeetCode — 1800+** contest rating with 500+ problems solved.
+
+✰ **JEE Main** — Secured a position among the top 3% of 1.4 million candidates nationwide.
 ---
 
 ---
