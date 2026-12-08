@@ -57,7 +57,7 @@ Credits and references used in this README:
 
 ✰ Engineering scalable, fault-tolerant distributed systems with a focus on backend performance and reliability.
 
-✰ Implementing Transformer-based language models, focusing on LLM inference, attention mechanisms, and text generation.
+✰ Implementing Transformer-based language models from scratch, focusing on LLM inference, attention mechanisms, and text generation.
 
 ✰ Building RAG pipelines and knowledge graph-based retrieval systems for contextual reasoning.
 
