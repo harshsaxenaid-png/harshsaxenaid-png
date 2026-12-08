@@ -52,7 +52,17 @@ Credits and references used in this README:
 
 ---
 
+
+## 🔭 What I'm Working On
+
+✰ Engineering scalable, fault-tolerant distributed systems with a focus on backend performance and reliability.
+
+✰ Implementing Transformer-based language models, focusing on LLM inference, attention mechanisms, and text generation.
+
+✰ Building RAG pipelines and knowledge graph-based retrieval systems for contextual reasoning.
+
 ---
+
 
 ## 🛠️ Tech Stack
 
