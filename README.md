@@ -166,7 +166,7 @@ Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Ngin
 ### 2. Clinical AI – Multimodal Medical AI Platform
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop" alt="Clinical AI" width="85%">
+  <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop" alt="Clinical AI" width="40%">
 </p>
 
 **What it does:**  
