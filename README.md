@@ -30,9 +30,11 @@ Credits and references used in this README:
 
 ✰ Amazon ML Summer School 2026 - Selected among the top 1% nationwide.
 
+✰ Point of Contact (POC) @ Training & Placement Cell, IIIT Bhopal.
+
 ✰ AI/ML Lead @ IIIT Bhopal - Leading software engineering and ML workshops, mentoring 700+ students and helping teams tackle technical challenges.
 
-✰ Point of Contact (POC) @ Training & Placement Cell, IIIT Bhopal.
+
 
 ---
 
