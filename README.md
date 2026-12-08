@@ -20,12 +20,18 @@ Credits and references used in this README:
 
 ## About Me
 
-✰ I'm a 3rd year B.Tech student at IIIT Bhopal with a CGPA of 8.89, interested in backend engineering and AI/ML.
+
+✰ I'm a 3rd-year B.Tech student at IIIT Bhopal with a CGPA of 8.89, interested in backend engineering and AI/ML.
+
 ✰ Ex-Software Intern @ DRDO — Developed and evaluated NLP pipelines for extracting structured information from unstructured documents, comparing extraction approaches and optimizing processing workflows.
+
 ✰ Research Intern @ IIT (BHU), Varanasi — Developing multi-level knowledge graph retrieval pipelines for structured data processing, relationship-aware retrieval, and contextual reasoning in large-scale RAG systems.
+
 ✰ Amazon ML Summer School 2026 — Selected among the top 1% nationwide.
+
 ✰ AI/ML Lead @ IIIT Bhopal — Leading software engineering and ML workshops, mentoring 700+ students and helping teams tackle technical challenges.
-✰ Point Of Contant (POC) @ TnP IIIT Bhopal
+
+✰ Point of Contact (POC) @ Training & Placement Cell, IIIT Bhopal.
 
 ---
 
