@@ -142,7 +142,7 @@ Credits and references used in this README:
 ### 1. TaskFlow – Distributed Task Processing
 
 <p align="center">
-  <img src="assets/taskflow.png" alt="TaskFlow" width="85%">
+  <img src="assets/TaskFlowIMG.webp" alt="TaskFlow" width="85%">
 </p>
 
 **What it does:**  
