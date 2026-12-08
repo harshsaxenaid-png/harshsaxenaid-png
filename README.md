@@ -183,7 +183,7 @@ Developed the multimodal processing and RAG pipeline, covering OCR, speech trans
 - Improved retrieval relevance by **25%**.
 
 <p align="center">
-  <a href="YOUR_CLINICAL_AI_VIDEO_LINK">▶️ Demo Video</a>
+  <a href="https://drive.google.com/file/d/1u5MYuZfm9bZsB-dZ1WE18c3VgFBj0kOZ/view">▶️ Demo Video</a>
   &nbsp; | &nbsp;
   <a href="https://github.com/harshsaxenaid-png/clinical_ai_backend">💻 GitHub Repository</a>
 </p>
@@ -209,7 +209,7 @@ Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, an
 - Automated scheduling through constraint-based optimization.
 
 <p align="center">
-  <a href="YOUR_METRO_VIDEO_LINK">▶️ Demo Video</a>
+  <a href="https://drive.google.com/file/d/1iuMrO63VYKB4Tzd5stxJaAaBP3dtFRI5/view">▶️ Demo Video</a>
   &nbsp; | &nbsp;
   <a href="https://github.com/harshsaxenaid-png/kochi_metro_backend">💻 GitHub Repository</a>
 </p>
