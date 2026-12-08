@@ -165,20 +165,26 @@ Designed and built the system using Redis Streams, AsyncIO, PostgreSQL, and Ngin
 
 ### 2. Clinical AI – Multimodal Medical AI Platform
 
+
 <p align="center">
   <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop" alt="Clinical AI" width="40%">
 </p>
 
-**What it does:**  
+
+**What it does:** 
+
 An AI platform that helps doctors analyze medical information from text, PDFs, images, and audio to generate explainable diagnostic suggestions.
 
 **What I built:**  
+
 Developed the multimodal processing and RAG pipeline, covering OCR, speech transcription, document processing, embeddings, and semantic retrieval. Integrated FAISS and Redis to retrieve relevant medical knowledge and support AI-generated diagnostic suggestions.
 
 **Results:**
+
 - Built a searchable knowledge base of **4,000+ medical articles**.
 - Improved diagnostic accuracy by **15%**.
 - Improved retrieval relevance by **25%**.
+  
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1u5MYuZfm9bZsB-dZ1WE18c3VgFBj0kOZ/view">▶️ Demo Video</a>
