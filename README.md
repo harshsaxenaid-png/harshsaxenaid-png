@@ -13,9 +13,10 @@ Credits and references used in this README:
 
 #  HARSH SAXENA
 
-**AI Systems Engineer | ML, RAG, Optimization & Scalable Intelligent Systems**
+**Information Technology Student | AI/ML & Backend Engineering**
 
 ---
+
 
 ## About Me
 
