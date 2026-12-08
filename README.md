@@ -64,78 +64,6 @@ Credits and references used in this README:
 ---
 
 
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,sqlite" />
-</p>
-
-### 🤖 Machine Learning & Deep Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
-</p>
-
-### 🧠 Generative AI & NLP
-<p>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/FAISS-00ADD8?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/BERT-orange?style=for-the-badge&logo=google&logoColor=white" alt="BERT"/>
-  <img src="https://img.shields.io/badge/GPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="GPT"/>
-</p>
-
-### 🗄️ Databases & Vector Stores
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase" />
-</p>
-
-### ⚙️ Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
-
-### 🐳 DevOps & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/>
-</p>
-
-### 🛠️ Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,jupyter,postman" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
-</p>
-
-### 📊 Data Science & Analysis
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
-</p>
-
-### 🧩 Specialized AI/ML Expertise
-* **Retrieval-Augmented Generation (RAG)** - Vector databases, semantic embeddings, FAISS (1M+ vectors)
-* **Ensemble Modeling** - XGBoost, Random Forest, GBM, Linear Models with auto-selection
-* **Time-Series Analysis** - LSTMs, Rolling-Window Features, Walk-Forward Validation
-* **Optimization** - OR-Tools CP-SAT, Constraint Satisfaction Problems (CSP)
-* **NLP & Transformers** - BERT, GPT, Medical NLP, Document Processing (docTR, OCR)
-* **Multimodal AI** - PDF, Audio (Whisper), Text integration with safety-constrained pipelines
-* **Explainable AI** - Counterfactual Analysis, What-if Simulations, Model Interpretability
-
----
-
-
----
-
 
 ## 🚀 Featured Projects
 
@@ -227,6 +155,79 @@ Developed a hybrid ML and optimization pipeline using XGBoost, Random Forest, an
 </p>
 
 ---
+
+
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,sqlite" />
+</p>
+
+### 🤖 Machine Learning & Deep Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+</p>
+
+### 🧠 Generative AI & NLP
+<p>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/FAISS-00ADD8?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/BERT-orange?style=for-the-badge&logo=google&logoColor=white" alt="BERT"/>
+  <img src="https://img.shields.io/badge/GPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="GPT"/>
+</p>
+
+### 🗄️ Databases & Vector Stores
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase" />
+</p>
+
+### ⚙️ Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+### 🐳 DevOps & Deployment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/>
+</p>
+
+### 🛠️ Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,jupyter,postman" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+</p>
+
+### 📊 Data Science & Analysis
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
+</p>
+
+
+### 🧩 Specialized AI/ML Expertise
+* **Retrieval-Augmented Generation (RAG)** - Vector databases, semantic embeddings, FAISS (1M+ vectors)
+* **Ensemble Modeling** - XGBoost, Random Forest, GBM, Linear Models with auto-selection
+* **Time-Series Analysis** - LSTMs, Rolling-Window Features, Walk-Forward Validation
+* **Optimization** - OR-Tools CP-SAT, Constraint Satisfaction Problems (CSP)
+* **NLP & Transformers** - BERT, GPT, Medical NLP, Document Processing (docTR, OCR)
+* **Multimodal AI** - PDF, Audio (Whisper), Text integration with safety-constrained pipelines
+* **Explainable AI** - Counterfactual Analysis, What-if Simulations, Model Interpretability
+
+---
+
 
 
 ## Connect with Me
